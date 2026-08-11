@@ -1,0 +1,8 @@
+torch
+torchvision
+transformers
+qwen-vl-utils
+fastapi
+uvicorn[standard]
+python-multipart
+Pillow
